@@ -1,0 +1,18 @@
+{
+  "name": "ecommerce-user-api-assignment",
+  "version": "1.0.0",
+  "description": "Simple user registration API with PostgreSQL integration tests and GitHub Actions CI",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "pg": "^8.13.1"
+  },
+  "devDependencies": {
+    "supertest": "^7.0.0"
+  }
+}
